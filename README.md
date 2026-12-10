@@ -30,6 +30,5 @@ TypeScript · React / Next.js · Python · FastAPI · LangGraph / LangChain · P
 2. ⭐ Starred [rauchg/winamp-ui-sdk](https://github.com/rauchg/winamp-ui-sdk)<br>
 3. 🔱 Forked [untilhamza/panel](https://github.com/untilhamza/panel) from [serveroshq/panel](https://github.com/serveroshq/panel)<br>
 4. ⭐ Starred [serveroshq/panel](https://github.com/serveroshq/panel)<br>
-5. 🔱 Forked [untilhamza/sakutto](https://github.com/untilhamza/sakutto) from [jammaru/sakutto](https://github.com/jammaru/sakutto)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--END_SECTION:activity-->
