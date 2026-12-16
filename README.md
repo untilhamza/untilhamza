@@ -26,7 +26,5 @@ TypeScript · React / Next.js · Python · FastAPI · LangGraph / LangChain · P
 
 <!--START_SECTION:activity-->
 <!--RECENT_ACTIVITY:start-->
-1. ⭐ Starred [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills)<br>
-2. ⭐ Starred [rauchg/winamp-ui-sdk](https://github.com/rauchg/winamp-ui-sdk)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--END_SECTION:activity-->
