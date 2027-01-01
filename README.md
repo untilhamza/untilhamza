@@ -28,8 +28,8 @@ TypeScript · React / Next.js · Python · FastAPI · LangGraph / LangChain · P
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
 2. 💪 Opened PR [#39](undefined) in [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
-3. ⬆️ Pushed undefined commit(s) to [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
-4. ⬆️ Pushed undefined commit(s) to [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
-5. 💪 Opened PR [#38](undefined) in [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
+3. 💪 Opened PR [#38](undefined) in [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
+4. 💪 Opened PR [#37](undefined) in [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
+5. 💪 Opened PR [#36](undefined) in [HoverNotes/hovernotes-obsidian](https://github.com/HoverNotes/hovernotes-obsidian)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--END_SECTION:activity-->
